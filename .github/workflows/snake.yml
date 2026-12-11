@@ -5,7 +5,7 @@ on:
     - cron: "0 0 * * *"
   workflow_dispatch:
 
-# Memberikan izin tulis langsung ke repositori
+# Grant write permission directly to the repository
 permissions:
   contents: write
 
