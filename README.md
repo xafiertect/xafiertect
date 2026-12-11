@@ -1,11 +1,21 @@
 <div align="center">
 
-  <!-- Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:1a2639,100:294172&height=210&section=header&text=QIQI&fontSize=64&fontColor=58a6ff&fontAlignY=38&animation=twinkling&desc=AI%20Engineer%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Full-Stack%20AI&descSize=18&descAlignY=62&descAlign=50" width="100%" alt="QIQI Header Banner" />
+  <!-- Adaptive Header Banner (Dark / Light) -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&color=0:0d1117,55:162447,100:294172&height=180&section=header&text=QIQI&fontSize=64&fontColor=79c0ff&fontAlignY=42&animation=twinkling&desc=AI%20Engineer%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Full-Stack%20AI&descSize=18&descAlignY=68&descAlign=50" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=soft&color=0:1e3a8a,50:294172,100:51a2da&height=180&section=header&text=QIQI&fontSize=64&fontColor=ffffff&fontAlignY=42&animation=twinkling&desc=AI%20Engineer%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Full-Stack%20AI&descSize=18&descAlignY=68&descAlign=50" />
+    <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1e3a8a,50:294172,100:51a2da&height=180&section=header&text=QIQI&fontSize=64&fontColor=ffffff&fontAlignY=42&animation=twinkling&desc=AI%20Engineer%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Full-Stack%20AI&descSize=18&descAlignY=68&descAlign=50" width="100%" alt="QIQI Header Banner" />
+  </picture>
 
-  <!-- Animated Typing Text -->
+  <br/>
+
+  <!-- Adaptive Animated Typing SVG (Dark / Light) -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems+%26+Real-World+AI;Computer+Vision+%2B+LLM+Fine-Tuning;Architecting+Full-Stack+AI+Services;Powered+by+Fedora+Linux+%F0%9F%90%A7" alt="Typing SVG" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems+%26+Real-World+AI;Computer+Vision+%2B+LLM+Fine-Tuning+%26+RAG;Architecting+Full-Stack+AI+Services;Powered+by+Fedora+Linux+%F0%9F%90%A7" />
+      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=294172&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems+%26+Real-World+AI;Computer+Vision+%2B+LLM+Fine-Tuning+%26+RAG;Architecting+Full-Stack+AI+Services;Powered+by+Fedora+Linux+%F0%9F%90%A7" />
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=294172&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems+%26+Real-World+AI;Computer+Vision+%2B+LLM+Fine-Tuning+%26+RAG;Architecting+Full-Stack+AI+Services;Powered+by+Fedora+Linux+%F0%9F%90%A7" alt="Typing SVG" />
+    </picture>
   </a>
 
   <br/>
@@ -14,7 +24,7 @@
   <a href="https://linkedin.com/in/rizqi-maulidiyah-110114396">
     <img src="https://img.shields.io/badge/LinkedIn-QIQI-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <img src="https://img.shields.io/badge/Location-Malang%2C%20Indonesia-1E293B?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" alt="Location: Malang, Indonesia" />
+  <img src="https://img.shields.io/badge/Location-Malang%2C%20Indonesia-294172?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location: Malang, Indonesia" />
   <img src="https://img.shields.io/badge/OS-Fedora%20Linux-51A2DA?style=for-the-badge&logo=fedora&logoColor=white" alt="OS: Fedora Linux" />
 
 </div>
@@ -23,23 +33,18 @@
 
 ## ⚡ About Me
 
-Hi, I'm **QIQI** — an AI Engineer and Machine Learning enthusiast passionate about building practical, production-ready intelligent systems, from computer vision and LLM fine-tuning to end-to-end full-stack AI applications.
+Hi, I'm **QIQI** — an **AI Engineer** and **Machine Learning Enthusiast** from Malang, Indonesia, running **Fedora Linux** as my daily driver.
 
-```yaml
-# qiqi@fedora:~ $ cat profile.yml
-name: QIQI
-role: AI Engineer & Machine Learning Enthusiast
-os: Fedora Linux 🐧
-location: Malang, Indonesia
-focus:
-  - Machine Learning & Computer Vision
-  - LLM Fine-Tuning & RAG Systems
-  - Full-Stack AI Web Architecture
-active_projects:
-  - SPARK (AI for MSMEs)
-  - indo-macro-scraper
-  - ETL-PIPELINE
-```
+My portfolio focuses on turning AI ideas into practical, real-world applications. I enjoy working across the entire AI lifecycle — from building clean data pipelines and training machine learning models, to fine-tuning LLMs and deploying scalable full-stack AI services that solve tangible problems.
+
+### 🧠 AI Interests & Focus Areas
+
+- **👁️ Computer Vision & Deep Learning** — Designing and training neural networks with PyTorch for visual understanding and real-world inference.
+- **🤖 Large Language Models & RAG** — Fine-tuning LLMs and building Retrieval-Augmented Generation (RAG) workflows for intelligent assistants and diagnostics.
+- **📊 Applied Machine Learning & Data Engineering** — Creating automated ETL pipelines, predictive models (XGBoost, scikit-learn), and actionable analytics dashboards.
+- **🌐 Full-Stack AI Systems** — Connecting AI models to production web interfaces with FastAPI, React, PostgreSQL, and Docker.
+
+> 🚀 **Active Projects:** `SPARK` *(AI solutions for MSMEs)* · `indo-macro-scraper` · `ETL-PIPELINE`
 
 ---
 
@@ -47,7 +52,11 @@ active_projects:
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,pytorch,scikitlearn,fastapi,postgres,react,tailwind,docker,git,fedora&theme=dark" alt="Tech Stack Icons" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,scikitlearn,fastapi,postgres,react,tailwind,docker,git,fedora&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,pytorch,scikitlearn,fastapi,postgres,react,tailwind,docker,git,fedora&theme=light" />
+      <img src="https://skillicons.dev/icons?i=py,pytorch,scikitlearn,fastapi,postgres,react,tailwind,docker,git,fedora&theme=light" alt="Tech Stack Icons" />
+    </picture>
   </a>
 </div>
 
@@ -75,12 +84,24 @@ active_projects:
 ## 📈 GitHub Metrics
 
 <p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=xafiertect&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=xafiertect&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=xafiertect&show_icons=true&theme=tokyonight&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=xafiertect&show_icons=true&title_color=294172&icon_color=51A2DA&text_color=24292f&bg_color=f6f8fa&hide_border=true" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=xafiertect&show_icons=true&title_color=294172&icon_color=51A2DA&text_color=24292f&bg_color=f6f8fa&hide_border=true" width="48%" alt="GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=xafiertect&layout=compact&theme=tokyonight&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=xafiertect&layout=compact&title_color=294172&text_color=24292f&bg_color=f6f8fa&hide_border=true" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=xafiertect&layout=compact&title_color=294172&text_color=24292f&bg_color=f6f8fa&hide_border=true" width="48%" alt="Top Languages" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=xafiertect&theme=tokyonight&hide_border=true" width="97%" alt="GitHub Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=xafiertect&theme=tokyonight&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=xafiertect&background=f6f8fa&ring=294172&fire=51A2DA&currStreakNum=24292f&sideNums=24292f&currStreakLabel=294172&sideLabels=24292f&dates=57606a&stroke=d0d7de&hide_border=true" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=xafiertect&background=f6f8fa&ring=294172&fire=51A2DA&currStreakNum=24292f&sideNums=24292f&currStreakLabel=294172&sideLabels=24292f&dates=57606a&stroke=d0d7de&hide_border=true" width="97%" alt="GitHub Streak" />
+  </picture>
 </p>
 
 ---
@@ -89,12 +110,16 @@ active_projects:
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xafiertect/xafiertect/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xafiertect/xafiertect/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/xafiertect/xafiertect/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xafiertect/xafiertect/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xafiertect/xafiertect/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/xafiertect/xafiertect/output/github-contribution-grid-snake.svg" />
   </picture>
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:294172,50:161b22,100:0d1117&height=100&section=footer" width="100%" alt="Footer Wave" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:162447,100:294172&height=100&section=footer" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:294172,50:3c6eb4,100:51a2da&height=100&section=footer" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:294172,50:3c6eb4,100:51a2da&height=100&section=footer" width="100%" alt="Footer Wave" />
+  </picture>
 </div>
