@@ -33,16 +33,30 @@
 
 ## ⚡ About Me
 
-Hi, I'm **QIQI** — an **AI Engineer** and **Machine Learning Enthusiast** from Malang, Indonesia, running **Fedora Linux** as my daily driver.
+Hi, I'm **QIQI** — an **AI Engineer** and **Machine Learning Enthusiast** from Malang, Indonesia, running **Fedora Linux** as my daily driver. My portfolio focuses on turning AI research into practical, production-ready systems — from data pipelines and model training to LLM fine-tuning and full-stack AI applications.
 
-My portfolio focuses on turning AI ideas into practical, real-world applications. I enjoy working across the entire AI lifecycle — from building clean data pipelines and training machine learning models, to fine-tuning LLMs and deploying scalable full-stack AI services that solve tangible problems.
-
-### 🧠 AI Interests & Focus Areas
-
-- **👁️ Computer Vision & Deep Learning** — Designing and training neural networks with PyTorch for visual understanding and real-world inference.
-- **🤖 Large Language Models & RAG** — Fine-tuning LLMs and building Retrieval-Augmented Generation (RAG) workflows for intelligent assistants and diagnostics.
-- **📊 Applied Machine Learning & Data Engineering** — Creating automated ETL pipelines, predictive models (XGBoost, scikit-learn), and actionable analytics dashboards.
-- **🌐 Full-Stack AI Systems** — Connecting AI models to production web interfaces with FastAPI, React, PostgreSQL, and Docker.
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4>👁️ Computer Vision & Deep Learning</h4>
+      Designing and training neural networks with PyTorch for visual perception and real-world inference.
+    </td>
+    <td width="50%" valign="top">
+      <h4>🤖 Large Language Models & RAG</h4>
+      Fine-tuning LLMs and building Retrieval-Augmented Generation workflows for intelligent assistants and diagnostics.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📊 Applied ML & Data Engineering</h4>
+      Building automated ETL pipelines, predictive models (XGBoost, scikit-learn), and analytics dashboards.
+    </td>
+    <td width="50%" valign="top">
+      <h4>🌐 Full-Stack AI Systems</h4>
+      Connecting AI models to scalable web apps with FastAPI, React, PostgreSQL, and Docker for production use.
+    </td>
+  </tr>
+</table>
 
 > 🚀 **Active Projects:** `SPARK` *(AI solutions for MSMEs)* · `indo-macro-scraper` · `ETL-PIPELINE`
 
@@ -53,31 +67,76 @@ My portfolio focuses on turning AI ideas into practical, real-world applications
 <div align="center">
   <a href="https://skillicons.dev">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,scikitlearn,fastapi,postgres,react,tailwind,docker,git,fedora&theme=dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,pytorch,scikitlearn,fastapi,postgres,react,tailwind,docker,git,fedora&theme=light" />
-      <img src="https://skillicons.dev/icons?i=py,pytorch,scikitlearn,fastapi,postgres,react,tailwind,docker,git,fedora&theme=light" alt="Tech Stack Icons" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,scikitlearn,fastapi,postgres,react,tailwind,docker,git,linux&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,pytorch,scikitlearn,fastapi,postgres,react,tailwind,docker,git,linux&theme=light" />
+      <img src="https://skillicons.dev/icons?i=py,pytorch,scikitlearn,fastapi,postgres,react,tailwind,docker,git,linux&theme=light" alt="Tech Stack Icons" />
     </picture>
   </a>
 </div>
 
 <br/>
 
-| Domain | Technologies |
-| :--- | :--- |
-| **AI & Machine Learning** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) |
-| **Backend & Data** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
-| **DevOps & OS** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Fedora Linux](https://img.shields.io/badge/Fedora%20Linux-51A2DA?style=flat-square&logo=fedora&logoColor=white) |
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <b>🧠 AI & Machine Learning</b><br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+      <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+    </td>
+    <td width="50%" valign="top">
+      <b>⚙️ Backend & Data</b><br/><br/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🎨 Frontend</b><br/><br/>
+      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+      <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+    </td>
+    <td width="50%" valign="top">
+      <b>🐧 DevOps & OS</b><br/><br/>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+      <img src="https://img.shields.io/badge/Fedora%20Linux-51A2DA?style=flat-square&logo=fedora&logoColor=white" alt="Fedora Linux" />
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 📌 Featured Projects
 
-| Repository | Description | Tech Stack |
-| :--- | :--- | :--- |
-| 🦛 **[wrappyt](https://github.com/xafiertect/wrappyt)** | AI-powered YouTube view-drop diagnostics and RAG-based creator consultation. | `FastAPI` `React` `XGBoost` `Gemini RAG` |
-| 📊 **[E-Commerce Public](https://github.com/xafiertect/E-Commerce-Public)** | Interactive e-commerce analytics dashboard with RFM customer segmentation. | `Python` `Streamlit` `Pandas` |
-| 🔄 **[ETL-PIPELINE](https://github.com/xafiertect/ETL-PIPELINE)** | Automated web scraping, extraction, and transformation pipeline for product data. | `Python` `Web Scraping` `ETL` |
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="24%">Repository</th>
+      <th align="left" width="46%">Description</th>
+      <th align="left" width="30%">Tech Stack</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>🦛 <a href="https://github.com/xafiertect/wrappyt"><b>wrappyt</b></a></td>
+      <td>AI-powered YouTube view-drop diagnostics and RAG-based creator consultation.</td>
+      <td><code>FastAPI</code> <code>React</code> <code>XGBoost</code> <code>Gemini RAG</code></td>
+    </tr>
+    <tr>
+      <td>📊 <a href="https://github.com/xafiertect/E-Commerce-Public"><b>E-Commerce Public</b></a></td>
+      <td>Interactive e-commerce analytics dashboard with RFM customer segmentation.</td>
+      <td><code>Python</code> <code>Streamlit</code> <code>Pandas</code></td>
+    </tr>
+    <tr>
+      <td>🔄 <a href="https://github.com/xafiertect/ETL-PIPELINE"><b>ETL-PIPELINE</b></a></td>
+      <td>Automated web scraping, extraction, and transformation pipeline for product data.</td>
+      <td><code>Python</code> <code>Web Scraping</code> <code>ETL</code></td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
