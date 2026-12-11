@@ -2,9 +2,9 @@
 
   <!-- Adaptive Header Banner (Dark / Light) -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&color=0:0d1117,55:162447,100:294172&height=180&section=header&text=QIQI&fontSize=64&fontColor=79c0ff&fontAlignY=42&animation=twinkling&desc=AI%20Engineer%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Full-Stack%20AI&descSize=18&descAlignY=68&descAlign=50" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=soft&color=0:1e3a8a,50:294172,100:51a2da&height=180&section=header&text=QIQI&fontSize=64&fontColor=ffffff&fontAlignY=42&animation=twinkling&desc=AI%20Engineer%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Full-Stack%20AI&descSize=18&descAlignY=68&descAlign=50" />
-    <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1e3a8a,50:294172,100:51a2da&height=180&section=header&text=QIQI&fontSize=64&fontColor=ffffff&fontAlignY=42&animation=twinkling&desc=AI%20Engineer%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Full-Stack%20AI&descSize=18&descAlignY=68&descAlign=50" width="100%" alt="QIQI Header Banner" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&color=0:0d1117%2C55:162447%2C100:294172&height=180&section=header&text=QIQI&fontSize=64&fontColor=79c0ff&fontAlignY=42&animation=twinkling&desc=AI%20Engineer%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Full-Stack%20AI&descSize=18&descAlignY=68&descAlign=50" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=soft&color=0:1e3a8a%2C50:294172%2C100:51a2da&height=180&section=header&text=QIQI&fontSize=64&fontColor=ffffff&fontAlignY=42&animation=twinkling&desc=AI%20Engineer%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Full-Stack%20AI&descSize=18&descAlignY=68&descAlign=50" />
+    <img src="https://capsule-render.vercel.app/api?type=soft&color=0:1e3a8a%2C50:294172%2C100:51a2da&height=180&section=header&text=QIQI&fontSize=64&fontColor=ffffff&fontAlignY=42&animation=twinkling&desc=AI%20Engineer%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Full-Stack%20AI&descSize=18&descAlignY=68&descAlign=50" width="100%" alt="QIQI Header Banner" />
   </picture>
 
   <br/>
@@ -67,9 +67,9 @@ Hi, I'm **QIQI** — an **AI Engineer** and **Machine Learning Enthusiast** from
 <div align="center">
   <a href="https://skillicons.dev">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,scikitlearn,fastapi,postgres,react,tailwind,docker,git,linux&theme=dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,pytorch,scikitlearn,fastapi,postgres,react,tailwind,docker,git,linux&theme=light" />
-      <img src="https://skillicons.dev/icons?i=py,pytorch,scikitlearn,fastapi,postgres,react,tailwind,docker,git,linux&theme=light" alt="Tech Stack Icons" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Cscikitlearn%2Cfastapi%2Cpostgres%2Creact%2Ctailwind%2Cdocker%2Cgit%2Clinux&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Cscikitlearn%2Cfastapi%2Cpostgres%2Creact%2Ctailwind%2Cdocker%2Cgit%2Clinux&theme=light" />
+      <img src="https://skillicons.dev/icons?i=py%2Cpytorch%2Cscikitlearn%2Cfastapi%2Cpostgres%2Creact%2Ctailwind%2Cdocker%2Cgit%2Clinux&theme=light" alt="Tech Stack Icons" />
     </picture>
   </a>
 </div>
@@ -177,8 +177,8 @@ Hi, I'm **QIQI** — an **AI Engineer** and **Machine Learning Enthusiast** from
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:162447,100:294172&height=100&section=footer" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:294172,50:3c6eb4,100:51a2da&height=100&section=footer" />
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:294172,50:3c6eb4,100:51a2da&height=100&section=footer" width="100%" alt="Footer Wave" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117%2C50:162447%2C100:294172&height=100&section=footer" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:294172%2C50:3c6eb4%2C100:51a2da&height=100&section=footer" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:294172%2C50:3c6eb4%2C100:51a2da&height=100&section=footer" width="100%" alt="Footer Wave" />
   </picture>
 </div>
