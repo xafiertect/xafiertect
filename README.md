@@ -144,14 +144,14 @@ Hi, I'm **QIQI** — an **AI Engineer** and **Machine Learning Enthusiast** from
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=xafiertect&show_icons=true&theme=tokyonight&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=xafiertect&show_icons=true&title_color=294172&icon_color=51A2DA&text_color=24292f&bg_color=f6f8fa&hide_border=true" />
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=xafiertect&show_icons=true&title_color=294172&icon_color=51A2DA&text_color=24292f&bg_color=f6f8fa&hide_border=true" width="48%" alt="GitHub Stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=xafiertect&show_icons=true&theme=tokyonight&hide_border=true&custom_title=QIQI%27s%20GitHub%20Stats" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=xafiertect&show_icons=true&title_color=294172&icon_color=51A2DA&text_color=24292f&bg_color=f6f8fa&hide_border=true&custom_title=QIQI%27s%20GitHub%20Stats" />
+    <img src="https://github-readme-stats-fast.vercel.app/api?username=xafiertect&show_icons=true&title_color=294172&icon_color=51A2DA&text_color=24292f&bg_color=f6f8fa&hide_border=true&custom_title=QIQI%27s%20GitHub%20Stats" width="48%" alt="GitHub Stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=xafiertect&layout=compact&theme=tokyonight&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=xafiertect&layout=compact&title_color=294172&text_color=24292f&bg_color=f6f8fa&hide_border=true" />
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=xafiertect&layout=compact&title_color=294172&text_color=24292f&bg_color=f6f8fa&hide_border=true" width="48%" alt="Top Languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=xafiertect&layout=compact&theme=tokyonight&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=xafiertect&layout=compact&title_color=294172&text_color=24292f&bg_color=f6f8fa&hide_border=true" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=xafiertect&layout=compact&title_color=294172&text_color=24292f&bg_color=f6f8fa&hide_border=true" width="48%" alt="Top Languages" />
   </picture>
 </p>
 
