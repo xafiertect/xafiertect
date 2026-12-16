@@ -33,7 +33,7 @@
 
 ## ⚡ About Me
 
-Hi, I'm **QIQI** — an **AI Engineer** and **Machine Learning Enthusiast** from Malang, Indonesia, running **Fedora Linux** as my daily driver. My portfolio focuses on turning AI research into practical, production-ready systems — from data pipelines and model training to LLM fine-tuning and full-stack AI applications.
+Hi, I'm **QQ** — an **AI Engineer** and **Machine Learning Enthusiast** from Malang, Indonesia, running **Fedora Linux** as my daily driver. My portfolio focuses on turning AI research into practical, production-ready systems — from data pipelines and model training to LLM fine-tuning and full-stack AI applications.
 
 <table width="100%">
   <tr>
